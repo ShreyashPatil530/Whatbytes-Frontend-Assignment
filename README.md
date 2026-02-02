@@ -3,7 +3,7 @@
 A premium e-commerce platform built with Next.js, featuring a modern UI, advanced filtering, and a seamless shopping experience.
 
 ## 🚀 Live Deployment
-**Live Demo:** [https://whatbytes-frontend-assignment-three.vercel.app/](https://whatbytes-frontend-assignment-three.vercel.app/) (Placeholder - Please update after deployment)
+**Live Demo:** [https://whatbytes-frontend-assignment-nine.vercel.app/](https://whatbytes-frontend-assignment-nine.vercel.app/) (Placeholder - Please update after deployment)
 
 ## ✨ Features
 
