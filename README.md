@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Whatbytes Frontend Assignment
 
-## Getting Started
+A premium e-commerce platform built with Next.js, featuring a modern UI, advanced filtering, and a seamless shopping experience.
 
-First, run the development server:
+## 🚀 Live Deployment
+**Live Demo:** [https://whatbytes-frontend-assignment-three.vercel.app/](https://whatbytes-frontend-assignment-three.vercel.app/) (Placeholder - Please update after deployment)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Home Page**:
+  - Responsive product grid (3 columns desktop, 1 mobile).
+  - Advanced filtering by Category and Price.
+  - Real-time search functionality.
+  - URL-synchronized filter state (shareable results).
+- **Product Detail Page**:
+  - Dynamic routing (`/product/[id]`).
+  - High-quality image display.
+  - Detailed product specifications and reviews.
+  - Quantity selector and cart integration.
+- **Cart System**:
+  - Persistent cart using Zustand and localStorage.
+  - Real-time item count badge.
+  - Quantity controls and item removal.
+  - Detailed price summary (Subtotal, Tax, Shipping).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **State Management**: [Zustand](https://zustand-demo.pmnd.rs/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-## Learn More
+## 📦 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
+- Node.js 18+
+- npm / yarn / pnpm
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ShreyashPatil530/Whatbytes-Frontend-Assignment.git
+   cd Whatbytes-Frontend-Assignment
+   ```
 
-## Deploy on Vercel
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 📁 Project Structure
+
+- `src/app`: Next.js App Router pages and layouts.
+- `src/components`: Reusable UI components (Layout, Shop).
+- `src/store`: Zustand state management (Cart).
+- `src/data`: Mock product data.
+- `src/styles`: Global CSS and Tailwind configuration.
+
+## 📝 License
+Distributed under the MIT License.
