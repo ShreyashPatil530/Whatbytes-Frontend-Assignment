@@ -48,7 +48,7 @@ const HeaderContent = () => {
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search products, brands, categories..."
-                    className="w-full bg-gray-50 border-none rounded-full py-2 pl-10 pr-4 focus:ring-2 focus:ring-black transition-all text-sm"
+                    className="w-full bg-gray-100 border-none rounded-full py-2 pl-10 pr-4 focus:ring-2 focus:ring-black transition-all text-sm text-gray-900 placeholder:text-gray-400"
                 />
             </form>
 
@@ -56,7 +56,7 @@ const HeaderContent = () => {
             <div className="flex items-center gap-2 sm:gap-4">
                 <Link
                     href="/cart"
-                    className="relative p-2 text-gray-600 hover:text-black hover:bg-gray-100 rounded-full transition-all"
+                    className="relative p-2 text-gray-600 hover:text-black hover:bg-gray-50 rounded-full transition-all"
                 >
                     <ShoppingCart size={22} />
                     {mounted && totalItems() > 0 && (
@@ -66,7 +66,7 @@ const HeaderContent = () => {
                     )}
                 </Link>
 
-                <button className="p-2 text-gray-600 hover:text-black hover:bg-gray-100 rounded-full transition-all">
+                <button className="p-2 text-gray-600 hover:text-black hover:bg-gray-50 rounded-full transition-all">
                     <User size={22} />
                 </button>
 
@@ -80,12 +80,12 @@ const HeaderContent = () => {
 
 export const Header = () => {
     return (
-        <header className="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <header className="sticky top-0 z-50 w-full bg-white border-b border-gray-100 shadow-sm">
             <Suspense fallback={
                 <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4 animate-pulse">
-                    <div className="w-32 h-8 bg-gray-100 rounded-lg" />
-                    <div className="flex-1 max-w-xl h-10 bg-gray-100 rounded-full" />
-                    <div className="w-24 h-8 bg-gray-100 rounded-lg" />
+                    <div className="w-32 h-8 bg-gray-50 rounded-lg" />
+                    <div className="flex-1 max-w-xl h-10 bg-gray-50 rounded-full" />
+                    <div className="w-24 h-8 bg-gray-50 rounded-lg" />
                 </div>
             }>
                 <HeaderContent />

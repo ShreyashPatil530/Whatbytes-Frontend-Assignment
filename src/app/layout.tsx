@@ -18,10 +18,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} min-h-screen bg-white text-gray-900 selection:bg-black selection:text-white antialiased`}>
+      <body className={`${inter.className} min-h-screen bg-[#fafafa] text-gray-900 selection:bg-black selection:text-white antialiased`}>
         <div className="flex flex-col min-h-screen">
           <Header />
           <main className="flex-grow">
+            <div className="bg-white border-b border-gray-100 shadow-sm mb-8">
+              {/* Optional Hero or breadcrumb area could go here */}
+            </div>
             {children}
           </main>
           <Footer />
